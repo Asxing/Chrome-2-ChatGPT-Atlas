@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Open in Atlas",
+  "version": "0.1.0",
+  "description": "Open current tab in ChatGPT Atlas",
+  "permissions": ["tabs", "nativeMessaging"],
+  "action": {
+    "default_title": "Open in Atlas"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "open-in-atlas": {
+      "suggested_key": {
+        "mac": "Alt+Shift+O",
+        "default": "Alt+Shift+O"
+      },
+      "description": "Open current tab in ChatGPT Atlas"
+    }
+  }
+}
